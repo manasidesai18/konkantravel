@@ -1,0 +1,54 @@
+body {
+    background-color:  #e0f7fa; /* new background */
+    color: #333;
+    line-height: 1.6;
+}
+
+
+header {
+    background: #004d40;
+    padding: 15px;
+    color: white;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.content {
+    padding: 20px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #004d40;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: #8bb3d1;
+}
