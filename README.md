@@ -55,6 +55,17 @@ git clone https://github.com/manasidesai18/konkantravel.git
 http://localhost/konkantravel/
 ```
 
+
+## 📸 Project Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Destinations
+![Destinations](screenshots/destinations.png)
+
+### Booking Page
+![Booking](screenshots/book.png)
 ## 👩‍💻 Developer
 
 **Manasi Desai**
